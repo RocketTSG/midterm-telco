@@ -106,7 +106,7 @@ OneHotEncoder, ColumnTransformer и Pipeline.
 Полная модель лучше пустышки на
 1.10 процентного пункта.
 
-![Сравнение моделей](figures/baseline.png)
+![Сравнение моделей](baseline.png)
 
 ## Выводы
 
